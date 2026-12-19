@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Uncomment and set your production domain once deployed:
-# Sitemap: https://YOUR-PRODUCTION-DOMAIN/sitemap.xml
+Sitemap: https://marioinvistigation.com/sitemap.xml
